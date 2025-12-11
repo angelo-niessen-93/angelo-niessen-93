@@ -8,7 +8,7 @@
 
 ###
 
-<img align="right" height="205" src="[https://https://cdn.pixabay.com/photo/2024/12/15/04/23/ai-generated-9268132_1280.jpg)"  />
+<img align="right" height="205" src="https://https://cdn.pixabay.com/photo/2024/12/15/04/23/ai-generated-9268132_1280.jpg"  />
 
 ###
 
